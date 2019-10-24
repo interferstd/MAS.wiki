@@ -1,11 +1,12 @@
 # Welcome to the MAS wiki!
 
-***
+Simple assembler
 
-` 
- outs str
- pushd 0
- end
-str:
- "Hello world!"
-`
+Like:
+
+    start:
+     outs str
+     pushd 0
+    end
+    str:
+     "Hello world!"
