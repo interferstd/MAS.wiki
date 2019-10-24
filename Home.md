@@ -2,6 +2,10 @@
 
 ***
 
-`
-pushq 0x12
+` 
+ outs str
+ pushd 0
+ end
+str:
+ "Hello world!"
 `
